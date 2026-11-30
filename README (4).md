@@ -8,7 +8,7 @@
 
 ## 1. 전체 자료를 실제로 읽어 들였다는 증거
 
-![자료를 읽은 범위](fig_range.png)
+<img width="2700" height="675" alt="fig_range" src="https://github.com/user-attachments/assets/41d772c1-e8ae-48b8-bd90-6c228b66613b" />
 
 2년 반 치 원본 HTML 폴더 전체를 코드로 읽고, 분석에서 제외한 구간과 종목을 이유와 함께 계수했다.
 
