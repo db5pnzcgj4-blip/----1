@@ -3,7 +3,6 @@
 
 * **발표자**: 아림 (2026. 11.)
 * **분석 대상**: 2024-04-15 ~ 2026-09-02 (573거래일, 업종 보유 2,914종목, 1,556,473행)
-* **발표 슬라이드**: [`금융통계_1차발표.html`](./금융통계_1차발표.html)
 
 ---
 
@@ -33,7 +32,7 @@
 
 ## 2. 자료의 결함 처리 요약 (총 22건)
 
-자료를 읽고 분석하는 과정에서 발견한 결함 22건을 숨기지 않고 기록했다. 핵심 결함 5건은 아래와 같으며, 전체 목록은 1~6번 [`week1_defects.md`](./week1_defects.md), 7~22번 [`defects_week2_3.md`](./defects_week2_3.md)에 정리했다.
+자료를 읽고 분석하는 과정에서 발견한 결함 22건을 숨기지 않고 기록했다. 핵심 결함 5건은 아래와 같다.
 
 | # | 결함 구분 | 발견 경위 및 내용 | 처리 방법 및 한계 |
 | :--- | :--- | :--- | :--- |
@@ -195,28 +194,4 @@
 ├── fin_q14.py                   # 재무 질문 1, 4 분석 스크립트
 ├── fin_q23.py                   # 재무 질문 2, 3 분석 스크립트
 ├── week3_fin_complete.py        # 재무 질문 5(PBR<1) 분석 및 시각화 (재무 1~4는 fin_q14.py, fin_q23.py)
-└── figs/                        # 발표 및 보고서용 시각화 결과물 (*.png)
-```
-
-### 실행 순서
-```bash
-# 1. 가상환경 생성 및 필수 패키지 설치
-python3 -m venv ~/venv
-source ~/venv/bin/activate
-pip install pandas lxml pyarrow matplotlib numpy
-
-# 2. 원본 HTML을 날짜별 parquet로 변환 (약 20분 소요)
-python3 stock_archive_example.py --step 4
-
-# 3. 공통 질문 1~4 실행 및 시각화 생성
-#    week2_complete_final.py는 PARQUET_DIR를 읽지 않고 현재 폴더의 parquet/를 찾는다 (결함 19)
-ln -sfn ~/parquet parquet
-python3 week2_complete_final.py
-
-# 4. 원본 HTML에서 기업실적분석 표 파싱 후 재무 질문 1~5 실행
-python3 fin_parse.py --all --workers 4      # fin_parquet/ (날짜별, 재무 2·3용)
-python3 fin_parse.py 2026-09-02              # fin_2026-09-02.parquet (재무 1·4용)
-PARQUET_DIR=~/parquet python3 fin_q14.py
-PARQUET_DIR=~/parquet python3 fin_q23.py
-PARQUET_DIR=~/parquet python3 week3_fin_complete.py
 ```
