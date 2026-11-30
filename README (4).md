@@ -190,7 +190,7 @@
 
 ### 재무 5. PBR < 1
 
-![재무 5. PBR < 1](fin_q5.png)
+<img width="2100" height="750" alt="fin_q5" src="https://github.com/user-attachments/assets/19d4f42b-8c36-440c-ab32-a4aa8967e973" />
 
 <!-- TODO: 아래 '정의를 바꾸면'의 week3_fin_complete.py 수치(+3.84% 등)는 PBR을 잰 시점이 코드에서 확인되지 않음. 확인해서 정의를 한 줄 적을 것 -->
 * **정의와 기준**: 마지막날(`2026-09-02`) 기준 PBR이 산출되는 2,723개 종목 중 $\text{PBR} < 1$ 종목의 비율 및 이후 수익률 비교 (PBR 결측 종목 제외).
