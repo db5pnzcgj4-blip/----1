@@ -96,7 +96,7 @@
 
 ### 질문 3. 업종 동조화
 
-![질문 3. 업종 동조화](w2_q3.png)
+<img width="2100" height="825" alt="fig_q3_new" src="https://github.com/user-attachments/assets/754030fb-7e4c-4a42-af70-3ca5a5783a6d" />
 
 * **정의와 기준**: 57개 업종 일 수익률 간 모든 업종 쌍 상관계수의 평균. 기본 급락일은 시장 수익률 하위 5%(29일).
   * 대상: 57개 업종의 모든 쌍, 573거래일
